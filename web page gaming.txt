@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S¹ | SOD-01 Gaming</title>
+
+<style>
+:root {
+    --bg: #090b12;
+    --panel: #111520;
+    --text: #f4f6fb;
+    --accent: #b7ff3c;
+    --muted: #9ba4b6;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+header {
+    width: 90%;
+    margin: auto;
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #252a36;
+}
+
+.brand {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+.nav-btn {
+    border: 1px solid var(--accent);
+    padding: 10px 15px;
+}
+
+.hero {
+    width: 90%;
+    margin: 80px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero h1 {
+    font-size: 75px;
+    margin: 25px 0;
+}
+
+.hero h1 span,
+h2 span {
+    color: var(--accent);
+}
+
+.hero p {
+    color: var(--muted);
+    line-height: 2;
+}
+
+.hero img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn {
+    padding: 14px 20px;
+    border-radius: 4px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.primary {
+    background: var(--accent);
+    color: #111;
+}
+
+.secondary {
+    border: 1px solid #444;
+}
+
+.games {
+    width: 90%;
+    margin: 100px auto;
+}
+
+.games h2,
+.features h2 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.game-card {
+    background: var(--panel);
+    padding: 15px;
+    border: 1px solid #252a36;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent);
+}
+
+.game-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.game-card h3 {
+    margin: 15px 0;
+}
+
+.game-card p {
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+button {
+    background: var(--accent);
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.features,
+.community {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.features p,
+.community p {
+    color: var(--muted);
+    line-height: 2;
+}
+
+.community button {
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: var(--muted);
+    border-top: 1px solid #252a36;
+}
+
+@media(max-width: 700px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .game-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a class="brand" href="#home">S¹ | SOD-01</a>
+
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#games">الألعاب</a>
+        <a href="#features">مميزاتنا</a>
+        <a href="#community">المجتمع</a>
+    </nav>
+
+    <a class="nav-btn" href="#games">اكتشف الألعاب</a>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+    <div>
+        <p>THE NEXT LEVEL STARTS HERE</p>
+
+        <h1>
+            العبها<br>
+            <span>بأسلوبك.</span>
+        </h1>
+
+        <p>
+            مرحباً بك في S¹ | SOD-01،
+            مساحة تجمع الشغف والتحدي
+            وأفضل عوالم الألعاب في تجربة واحدة.
+        </p>
+
+        <div class="actions">
+            <a href="#games" class="btn primary">
+                استكشف الألعاب
+            </a>
+
+            <a href="#features" class="btn secondary">
+                اكتشف المزيد
+            </a>
+        </div>
+    </div>
+
+    <img
+    src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=85"
+    alt="Gaming">
+</section>
+
+<section class="games" id="games">
+
+    <h2>عالم <span>الألعاب</span></h2>
+
+    <div class="game-grid">
+
+        <article class="game-card">
+            <img
+            src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=85"
+            alt="Gaming setup">
+
+            <h3>ألعاب التصويب</h3>
+            <p>تركيز وسرعة وتكتيك في كل مواجهة.</p>
+
+            <button class="explore-btn">
+                استكشف القسم
+            </button>
+        </article>
+
+        <article class="game-card">
+            <img
+            src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=85"
+            alt="Video games">
+
+            <h3>المغامرات</h3>
+            <p>عوالم واسعة وقصص تستحق الاكتشاف.</p>
+
+            <button class="explore-btn">
+                استكشف القسم
+            </button>
+        </article>
+
+        <article class="game-card">
+            <img
+            src="https://images.unsplash.com/photo-155074?auto=format&fit=crop&w=900&q=85"
+            alt="Gaming">
+
+            <h3>الألعاب التنافسية</h3>
+            <p>تحدّ أصدقاءك واصنع لحظات رائعة.</p>
+
+            <button class="explore-btn">
+                استكشف القسم
+            </button>
+        </article>
+
+    </div>
+</section>
+
+<section class="features" id="features">
+
+    <h2>لماذا <span>SOD-01</span>؟</h2>
+
+    <p>
+        تصميم عصري، واجهة سهلة،
+        وأقسام متنوعة لعشاق الألعاب.
+    </p>
+
+</section>
+
+<section class="community" id="community">
+
+    <h2>مستعد تدخل المستوى التالي؟</h2>
+
+    <p>مكانك في عالم الألعاب يبدأ من هنا.</p>
+
+    <button id="joinBtn">
+        انضم إلى التجربة
+    </button>
+
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 S¹ | SOD-01. جميع الحقوق محفوظة.</p>
+</footer>
+
+<script>
+// أزرار استكشاف الألعاب
+const buttons = document.querySelectorAll(".explore-btn");
+
+buttons.forEach(button => {
+    button.addEventListener("click", function() {
+        alert("مرحباً بك في S¹ | SOD-01 Gaming!");
+    });
+});
+
+// زر الانضمام
+const joinButton = document.getElementById("joinBtn");
+
+joinButton.addEventListener("click", function() {
+    alert("أهلاً بك في عالم SOD-01!");
+});
+</script>
+
+</body>
+</html>
